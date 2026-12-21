@@ -800,7 +800,7 @@ export function mergeModelConfigs(
 }
 
 /** Formats one custom language model entry for Pi's models.json. */
-function toPiModel(id: string, providerUrl: string, providerApi: CustomLanguageApi, config?: CustomModelConfig): Record<string, unknown> {
+export function toPiModel(id: string, providerUrl: string, providerApi: CustomLanguageApi, config?: CustomModelConfig): Record<string, unknown> {
   const entry: Record<string, unknown> = { id };
   const effectiveApi = config?.api ?? providerApi;
   if (config) {

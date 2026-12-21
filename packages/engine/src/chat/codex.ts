@@ -625,7 +625,7 @@ export function codexDriver(options: CodexOptions = {}): AgentDriver {
     async models(start) {
       const [program, ...first] = options.command ?? [codexPath()];
       // OhMyGame's OpenAI models after its own: paid from the OhMyGame account, through the engine's gateway.
-      return [...(await listModels(program!, first, start)), ...ownModels(start.env.OMG_HOME, "openai")];
+      return [...(await listModels(program!, first, start)), ...ownModels(start.env.OMG_HOME, "codex")];
     },
     commands(start) {
       const [program, ...first] = options.command ?? [codexPath()];
